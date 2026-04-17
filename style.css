@@ -1,0 +1,740 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  line-height: 1.6;
+  background-color: #fafafa;
+  font-weight: 600;
+  color: #333;
+  transition:  0.3s ease, color 0.3s ease;
+  
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1.5px;
+  margin: 40px 0 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  color: #0586aa;
+  text-shadow: 0 0 5px rgba(0, 200, 255, 0.2), 0 0 10px rgba(0, 200, 255, 0.1);
+}
+
+body.dark-mode h2 {
+  color: #ff00bb;
+  text-shadow: 
+    0 0 8px #ff00bb,
+    0 0 15px #ff00bb88,
+    0 0 30px #ff00bb55;
+}
+
+
+header {
+  background: linear-gradient(to right, #0586aa, #ff00bbbb);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  padding: 20px 20px;
+}
+
+nav ul li a:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: #fcfeff;
+  border-radius: 6px;
+  box-shadow: inset 0 -2px 0 #0586aa;
+}
+
+body.dark-mode nav ul li a:hover {
+  background-color: rgba(31, 165, 209, 0.2);
+  color: #ffffff;
+  box-shadow: inset 0 -2px 0 #ff00bb;
+  border-radius: 6px;
+}
+.download-cv-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(45deg, #0586aa, #ff00bb6a);
+  border-radius: 8px;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(0,200,255,0.5);
+}
+
+.download-cv-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #00c8ff, 0 0 30px #00c8ff70;
+}
+
+/* Dark mode */
+body.dark-mode .download-cv-btn {
+  background: linear-gradient(45deg, #ff00bb6a, #ff00bb);
+  color: #fff;
+  box-shadow: 0 0 10px #ff00bb80;
+}
+
+body.dark-mode .download-cv-btn:hover {
+  box-shadow: 0 0 15px #ff00bbec, 0 0 30px #ff00bb90;
+}
+.project h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00c8ff;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 0 0 5px #0586aa;
+  letter-spacing: 1px;
+}
+body.dark-mode .project h3{
+  color:#ff00bb90 ;
+  text-shadow: 0 0 5px #ff00bb;
+}
+.tech-icons {
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+
+
+
+
+/*زر تبديل المود*/
+
+.switch {
+  font-size: 17px;
+  position: relative;
+  display: inline-block;
+  width: 3.5em;
+  height: 2em;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  --background: #0586aa;
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--background);
+  transition: .5s;
+  border-radius: 30px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 1.4em;
+  width: 1.4em;
+  border-radius: 50%;
+  left: 10%;
+  bottom: 15%;
+  box-shadow: inset 8px -4px 0px 0px #fff000;
+  background: var(--background);
+  transition: .5s;
+}
+
+input:checked + .slider {
+  background-color: #ff00bb;
+}
+
+input:checked + .slider:before {
+  transform: translateX(100%);
+  box-shadow: inset 15px -4px 0px 15px #fff000;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode a,
+body.dark-mode .project-btn,
+body.dark-mode body {
+  color: white;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+#hero {
+  padding: 100px 20px;
+  border-bottom: #0586aa 5px solid;
+}
+body.dark-mode #hero{
+  border-bottom: #ff00bb 5px solid;
+
+}
+
+#hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+#hero p {
+  font-size: 20px;
+  color: #444;
+}
+#about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  
+  /* خلفية متدرجة ناعمة */
+  /* background: linear-gradient(135deg, #667eea, #764ba2); */
+}
+
+.about-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 600px;
+  text-align: center;
+
+  /* ظل ناعم */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  /* أنيميشن دخول */
+  animation: fadeInUp 1s ease;
+  transition: 0.3s;
+}
+
+/* حركة عند المرور بالماوس */
+.about-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+#about h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  
+}
+
+#about p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* أنيميشن */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* الوضع الليلي */
+
+
+body.dark-mode .about-container {
+  background: #090000;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+}
+
+
+
+body.dark #about p {
+  color: white;
+}
+
+
+
+.hero-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-img {
+  
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* الحركة */
+  animation: float 3s ease-in-out infinite;
+}
+
+/* أنيميشن الطفو */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+/* 
+.project {
+  background-color: white;
+  padding: 20px;
+  border-left: 10px solid #00c8ff;
+  border-right: 10px solid #00c8ff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  margin: 20px;
+  max-width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+} */
+
+/* .project-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  object-fit: cover;
+  max-height: 200px;
+} */
+
+
+
+
+
+/* .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+} */
+
+
+
+
+#projects {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+ 
+
+  /* ظل ناعم */
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); */
+
+  /* أنيميشن دخول */
+  animation: fadeInUp 1s ease;
+  transition: 0.3s;
+ 
+}
+
+/* حركة عند المرور بالماوس */
+#projects:hover {
+  transform: translateY(-8px);
+  /* box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25); */
+}
+body.dark-mode #projects{
+  background-color: #121212;
+}
+
+
+body.dark-mode .project {
+  background-color: #282727;
+  box-shadow: 0 0 5px rgba(232, 228, 228, 0.1);
+  border-left: 10px solid #ff00bb6a;
+  border-right: 10px solid #ff00bb6a;
+}
+
+
+/* skills */
+#skills {
+  padding: 40px 20px;
+  text-align: center;
+  
+}
+
+#skills h2 {
+  
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+/* Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* الكارد */
+.skill-card {
+  background: #fff;
+  padding: 10px 10px;
+  text-align: center;
+
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+/* Hover */
+.skill-card:hover {
+  transform: translateY(-8px) scale(1.05);
+}
+
+/* الأيقونات */
+.skill-card i {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #0586aa;
+  text-align: center;
+   
+  
+  
+
+}
+.dark-mode .skill-card i{
+  color: #ff00bbbb;
+   
+  
+
+}
+
+/* النص */
+.skill-card p {
+  font-size: 14px;
+  color: white;
+  text-align: center;
+}
+.dark-mode .skill-card{
+background: #1e1e1e;
+color: white;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to right, #0586aa, #ff00bbbb);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  #hero h1 {
+    font-size: 28px;
+  }
+}
+
+body.dark-mode footer {
+  background-color: #000;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #00c8ffe1;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+}
+
+.project-btn:hover {
+  background-color: #00b8e6;
+  box-shadow: 0 0 10px #00c8ff, 0 0 20px #00c8ff80;
+  transform: translateY(-2px);
+}
+
+body.dark-mode .project-btn {
+  background-color: #ff33c980;
+  color: white;
+}
+
+body.dark-mode .project-btn:hover {
+  background-color: #ff33c9;
+  
+  box-shadow: 0 0 15px #ff00bb, 0 0 30px #ff00bb80, 0 0 50px #ff33c980;
+  transform: translateY(-2px);
+}
+
+
+#contact .social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#contact .social-links a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #0586aa;
+  transition: color 0.3s;
+}
+
+#contact .social-links a:hover {
+  color: #ff00bb;
+}
+
+
+#contact .social-links a {
+  font-size: 28px;
+  margin: 0 10px;
+  color: #0586aa;
+  transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+}
+
+#contact .social-links a:hover {
+  transform: scale(1.2);
+  color: white;
+  text-shadow: 0 0 8px #0586aa, 0 0 16px #00c8ff99, 0 0 32px #00c8ff66;
+
+}
+
+/* الوضع الليلي */
+body.dark-mode #contact .social-links a {
+  color: #ff00bb;
+}
+
+body.dark-mode #contact .social-links a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px #ff00bb, 0 0 20px #ff00bb80;
+}
+
+
+
+ #projects{
+  width:100%;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 70px;
+ 
+}
+
+.project-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.696);
+  transition: 0.3s ease;
+  max-width: 320px;
+  margin-top: 20px;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgb(0, 0, 0);
+}
+
+/* الصورة */
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* المحتوى */
+.project-content {
+  padding: 15px;
+  text-align: left;
+}
+
+.project-content h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.project-content p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* التقنيات */
+.tech {
+  margin-bottom: 10px;
+}
+
+.tech span {
+  display: inline-block;
+  background: #f1f1f1;
+  padding: 5px 10px;
+  margin: 3px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+/* الأزرار */
+.project-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* زر Live */
+.btn.live {
+  background: #0586aa;
+  color: #fff;
+}
+
+.btn.live:hover {
+  background: #00aacc;
+  text-shadow: 0 0 8px #0586aa, 0 0 16px #00c8ff99, 0 0 32px #00c8ff66;
+
+}
+
+/* زر Code */
+.btn.code {
+  background: #333;
+  color: #fff;
+}
+
+.btn.code:hover {
+  background: #000;
+}
+
+/* الوضع الليلي للكارد */
+body.dark-mode .project-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 0, 187, 0.2);
+  transition: 0.3s ease;
+}
+
+/* عند التحويم (Glow Effect 🔥) */
+body.dark-mode .project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 0 10px #ff00bb,
+    0 0 20px #ff00bb80,
+    0 0 40px #ff00bb40;
+}
+
+/* الصورة */
+body.dark-mode .project-img {
+  opacity: 0.9;
+}
+
+/* النص */
+body.dark-mode .project-content h3 {
+  color: #ff00bb;
+  text-shadow: 0 0 5px #ff00bb80;
+}
+
+body.dark-mode .project-content p {
+  color: #ccc;
+}
+
+/* التقنيات */
+body.dark-mode .tech span {
+  background: rgba(255, 0, 187, 0.15);
+  color: #ff00bb;
+  border: 1px solid #ff00bb50;
+}
+
+/* الأزرار */
+body.dark-mode .btn.live {
+  background: #ff00bb80;
+  color: #fff;
+}
+
+body.dark-mode .btn.live:hover {
+  background: #ff00bb;
+  box-shadow: 
+    0 0 10px #ff00bb,
+    0 0 20px #ff00bb80,
+    0 0 40px #ff00bb60;
+}
+
+/* زر الكود */
+body.dark-mode .btn.code {
+  background: #333;
+  color: #fff;
+}
+
+body.dark-mode .btn.code:hover {
+  background: #000;
+  box-shadow: 
+    0 0 10px #ff00bb,
+    0 0 20px #ff00bb60;
+}
+
